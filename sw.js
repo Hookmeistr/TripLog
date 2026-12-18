@@ -1,4 +1,4 @@
-const VERSION = 'triplog-v3.14.93';
+const VERSION = 'triplog-v3.14.94';
 const STATIC = [
   '/TripLog/manifest.json',
   '/TripLog/icon-192.png',
